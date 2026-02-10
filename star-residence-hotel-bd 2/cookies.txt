@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.webflow.io	TRUE	/	FALSE	1999999999	_cfuvid	461YeZqWBlTrNSmoB8lnptRDqayT_BnCWY_9Pp.DCpI-1770727220856-0.0.1.1-604800000
+fortitude-template.webflow.io	TRUE	/	FALSE	1999999999	SameSite	None
+

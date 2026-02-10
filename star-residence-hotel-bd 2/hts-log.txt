@@ -1,0 +1,29 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 10 Feb 2026 18:40:19 at https://fortitude-template.webflow.io/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://fortitude-template.webflow.io/ -O1 "C:\Users\Rakib\Downloads\star-residence-hotel-bd 2" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:40:34	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/blog (from https://fortitude-template.webflow.io/)
+18:40:40	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/"https://cdn.prod.website-files.com/625a7fd81dde5ff598e46825/626286e5774f0992162467d8_hm-hero-light-poster-00001.jpg" (from https://fortitude-template.webflow.io/)
+18:40:40	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/room/queen-room (from https://fortitude-template.webflow.io/)
+18:40:42	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/post/types-of-hotels-resorts-and-vacation-packages (from https://fortitude-template.webflow.io/)
+18:40:43	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/template/licenses (from https://fortitude-template.webflow.io/)
+18:40:43	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/room/studio-room (from https://fortitude-template.webflow.io/rooms)
+18:40:43	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/blog (from https://fortitude-template.webflow.io/)
+18:40:45	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/"https://cdn.prod.website-files.com/625a7fd81dde5ff598e46825/626286e5774f0992162467d8_hm-hero-light-poster-00001.jpg" (from https://fortitude-template.webflow.io/)
+18:40:45	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/room/queen-room (from https://fortitude-template.webflow.io/)
+18:40:46	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/post/types-of-hotels-resorts-and-vacation-packages (from https://fortitude-template.webflow.io/)
+18:40:46	Warning: 	Retry after error 502 (Bad Gateway) at link https://fortitude-template.webflow.io/template/licenses (from https://fortitude-template.webflow.io/)
+18:40:46	Warning: 	Retry after error 502 () at link https://fortitude-template.webflow.io/room/studio-room (from https://fortitude-template.webflow.io/rooms)
+18:40:46	Error: 	"Bad Gateway" (502) after 2 retries at link https://fortitude-template.webflow.io/blog (from https://fortitude-template.webflow.io/)
+18:40:46	Error: 	"Bad Gateway" (502) after 2 retries at link https://fortitude-template.webflow.io/"https://cdn.prod.website-files.com/625a7fd81dde5ff598e46825/626286e5774f0992162467d8_hm-hero-light-poster-00001.jpg" (from https://fortitude-template.webflow.io/)
+18:40:46	Error: 	"Bad Gateway" (502) after 2 retries at link https://fortitude-template.webflow.io/room/queen-room (from https://fortitude-template.webflow.io/)
+18:40:46	Error: 	"Bad Gateway" (502) after 2 retries at link https://fortitude-template.webflow.io/post/types-of-hotels-resorts-and-vacation-packages (from https://fortitude-template.webflow.io/)
+18:40:46	Error: 	"Bad Gateway" (502) after 2 retries at link https://fortitude-template.webflow.io/template/licenses (from https://fortitude-template.webflow.io/)
+18:40:46	Error: 	"" (502) after 2 retries at link https://fortitude-template.webflow.io/room/studio-room (from https://fortitude-template.webflow.io/rooms)
+
+HTTrack Website Copier/3.49-2 mirror complete in 27 seconds : 98 links scanned, 79 files written (11915240 bytes overall) [10168615 bytes received at 376615 bytes/sec], 2518943 bytes transferred using HTTP compression in 26 files, ratio 23%, 10.6 requests per connection
+(6 errors, 12 warnings, 0 messages)
